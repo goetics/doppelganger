@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="doppelganger">
+  <style>.ink{fill:#1A1918}@media (prefers-color-scheme:dark){.ink{fill:#E8E4DA}}</style>
+  <g class="ink" fill-opacity="1" fill-rule="evenodd" stroke="none">
+    <!-- Crowned, horned toad-daemon head outer silhouette + carved eyes, nostrils, and shouting mouth -->
+    <path d="
+      M 60 12
+      L 66 26 L 75 18 L 76 32
+      C 84 26 93 17 97 8
+      C 103 20 100 36 90 45
+      C 102 54 108 68 106 83
+      C 104 99 87 109 60 109
+      C 33 109 16 99 14 83
+      C 12 68 18 54 30 45
+      C 20 36 17 20 23 8
+      C 27 17 36 26 44 32
+      L 45 18 L 54 26 Z
+
+      M 42 52
+      A 11 11 0 1 0 42 74
+      A 11 11 0 1 0 42 52 Z
+
+      M 78 52
+      A 11 11 0 1 0 78 74
+      A 11 11 0 1 0 78 52 Z
+
+      M 34 83
+      C 39 74 49 71 60 71
+      C 71 71 81 74 86 83
+      C 89 90 83 99 60 99
+      C 37 99 31 90 34 83 Z
+    "/>
+    <!-- Bold pupils inside eye cutouts -->
+    <circle cx="43" cy="63" r="4.2"/>
+    <circle cx="77" cy="63" r="4.2"/>
+    <!-- Bold curved tongue inside shouting mouth cutout -->
+    <path d="M 46 95 C 51 85 69 85 74 95 C 67 99 53 99 46 95 Z"/>
+  </g>
+</svg>
