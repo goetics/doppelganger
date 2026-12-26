@@ -1,12 +1,14 @@
-# Agents
+# Working on doppelganger
+
+One-way GitHub-to-Forgejo pull mirror reconciler (`goetics/doppelganger`).
 
 Read before changing behavior:
 
-- [principles](https://github.com/lowmagic/.github/blob/main/PRINCIPLES.md)
-- the org standards, copied as [docs/org-standards.md](docs/org-standards.md),
-  [docs/org-standards-python.md](docs/org-standards-python.md), and
-  [docs/org-standards-containers.md](docs/org-standards-containers.md)
-- [project standards](docs/standards.md)
+- [README](README.md): what doppelganger does and how to run it
+- [Spec](docs/SPEC.md) and [roadmap](docs/ROADMAP.md): design and build order
+- [goetics/.github/STANDARDS.md](https://github.com/goetics/.github/blob/main/STANDARDS.md) and [project standards](docs/standards.md)
+- [goetics/.github/BRAND.md](https://github.com/goetics/.github/blob/main/BRAND.md) for marks, favicons, and social cards
 
-Run `make check` before committing. It runs everything CI runs, except the org standards check:
-`make standards` (needs the network).
+Never commit secrets, PII, hostnames, tokens, or deployment config.
+
+Run `make check` offline before committing or pushing. Do not weaken, skip, or delete tests or linters to pass. Never run `git push`, tag, or publish without explicit user authorization.

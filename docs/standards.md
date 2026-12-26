@@ -1,10 +1,9 @@
 # Standards
 
-This repository follows the [org standards](org-standards.md) and the standards for its topics
-([containers](org-standards-containers.md), [python](org-standards-python.md)), unchanged copies of
-[lowmagic's](https://github.com/lowmagic/.github/tree/main/code-standards). `.org-standards` lists the topics it
-copies beyond the general one. The project owns application code, tests, CI, and portable packaging. The infra
-repository owns deployment values, placement, image pins, and encrypted secrets.
+`doppelganger` follows [goetics/.github/STANDARDS.md](https://github.com/goetics/.github/blob/main/STANDARDS.md).
+This file captures repo-specific conventions alongside [AGENTS.md](../AGENTS.md). The project owns application
+code, tests, CI, and portable packaging. The infra repository owns deployment values, placement, image pins, and
+encrypted secrets.
 
 ## Overrides
 
