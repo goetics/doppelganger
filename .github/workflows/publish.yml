@@ -10,7 +10,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     env:
-      IMAGE: ghcr.io/lowmagic/doppelganger
+      IMAGE: ghcr.io/goetics/doppelganger
     steps:
       - uses: actions/checkout@v7
       - name: Log in to GHCR
